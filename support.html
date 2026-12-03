@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>支持中心 · 薪有数 ShiftLedger</title>
+<style>
+  :root{--bg:#F2F3F7;--card:#FFF;--line:#E4E6EC;--text:#17191E;--sub:#6B7280;--brand:#176B5B;--soft:#E4F1ED;--warn:#FCEDE9}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font:16px/1.8 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+  main{max-width:760px;margin:0 auto;padding:40px 20px 72px}
+  header{background:var(--brand);color:#fff;border-radius:18px;padding:32px 30px;margin-bottom:24px}
+  header .k{font-size:13px;letter-spacing:.18em;opacity:.75;text-transform:uppercase}
+  header h1{margin:8px 0 6px;font-size:30px;line-height:1.3}
+  header p{margin:0;opacity:.85;font-size:14px}
+  section{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px 28px;margin-bottom:16px}
+  h2{font-size:18px;margin:0 0 12px;color:var(--brand)}
+  p{margin:0 0 10px}
+  ol,ul{margin:0;padding-left:22px}
+  li{margin:8px 0}
+  details{border-top:1px solid var(--line);padding:12px 0}
+  details:first-of-type{border-top:none}
+  summary{cursor:pointer;font-weight:600;color:var(--text)}
+  details p{margin:10px 0 0;color:var(--sub);font-size:15px}
+  .box{background:var(--soft);border-radius:16px;border:none}
+  .note{background:var(--warn);border-radius:16px;border:none;font-size:15px}
+  a{color:var(--brand)}
+  code{background:var(--bg);padding:2px 6px;border-radius:5px;font-size:14px}
+  footer{color:var(--sub);font-size:13px;text-align:center;margin-top:28px}
+  @media(max-width:520px){main{padding:18px 12px 48px}header{padding:24px 20px}section{padding:20px 18px}}
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="k">Support</div>
+    <h1>薪有数 · 支持中心</h1>
+    <p>倒班排班 · 加班费核算 · 工资条对账　|　版本 1.0</p>
+  </header>
+
+  <section class="box">
+    <h2>三步开始使用</h2>
+    <ol>
+      <li><strong>设置计薪口径</strong>：「设置」里填时薪或月薪、加班倍率、夜班补贴，全部数据只保存在本机。</li>
+      <li><strong>录入班表</strong>：在「班表」中点击日期选班次；周期排班可一次生成整月。</li>
+      <li><strong>核对工资</strong>：「对账」里录入工资条实发金额，App 会算出应发并标出差额，可导出 CSV 交给 HR。</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>常见问题</h2>
+    <details><summary>法定节假日、休息日、工作日加班分别怎么算？</summary>
+      <p>工作日延长工时按 1.5 倍；休息日加班且未安排补休按 2 倍；法定节假日当天按 3 倍。App 依据国务院办公厅公布的节假日安排区分「法定 3 倍日」与「调休放假日（2 倍）」，并把「调休上班日」按普通工作日处理，不会误算成休息日加班。</p></details>
+    <details><summary>为什么 10 月 4 日不是 3 倍？</summary>
+      <p>国庆假期中只有 10 月 1–3 日属于法定节假日（3 倍），其余为调休放假日，按休息日 2 倍口径处理。具体日期以当年国务院办公厅通知为准，可在「设置 → 节假日口径」查看与维护。</p></details>
+    <details><summary>「差额」出现负数是什么意思？</summary>
+      <p>差额 = 工资条实发 − 班表估算应发。负数表示实发低于估算，可能存在少算或漏项；正数通常来自补贴、奖金、全勤等未纳入估算的项目。估算结果仅用于自查，不构成工资结算依据，请以单位人事制度和劳动合同为准。</p></details>
+    <details><summary>换手机后数据会同步吗？</summary>
+      <p>不会自动同步。App 为纯本地存储，请先在旧设备「设置 → 导出班表 CSV」留档。若通过 iTunes / iCloud 完整备份恢复，应用沙盒数据可能随系统备份迁移。</p></details>
+    <details><summary>已购买 Pro，重装后怎么恢复？</summary>
+      <p>在「设置 → 恢复购买」或付费墙点击「恢复购买」，通过购买时使用的同一个 Apple ID 即可免费恢复，不会重复扣费。</p></details>
+    <details><summary>导出的 CSV 在哪里？</summary>
+      <p>点击导出后通过 iOS 系统分享面板选择存储位置（文件 App、邮件、微信等）。CSV 带 UTF-8 BOM，Excel 直接打开不会乱码。</p></details>
+  </section>
+
+  <section class="note">
+    <h2>关于核算结果</h2>
+    <p>本 App 依据你填写的参数做估算，用于自查与沟通，不代替用人单位的正式薪酬核算，也不提供法律意见。各地、各单位的计薪规则（综合工时制、不定时工时制、包干工资等）可能不同，如有争议请与人事部门核对。</p>
+  </section>
+
+  <section>
+    <h2>联系我们</h2>
+    <p>功能建议、口径疑问或问题反馈，请发送邮件至 <code>hp8747@163.com</code>，并附上：设备型号、iOS 版本、App 版本、问题复现步骤（截图可附，请勿包含真实姓名、工号、工资明细等敏感信息）。我们会在 7 个工作日内回复。</p>
+    <p><a href="index.html">隐私政策</a></p>
+  </section>
+
+  <footer>© 2026 薪有数 ShiftLedger　·　本页为静态页面，不加载任何外部脚本或统计代码。</footer>
+</main>
+<script>
+  // 托管站点以 ?sharecode= 作为访问凭证，站内互链必须继承该参数，否则会被拒绝访问。
+  // 本地直接双击打开（无查询参数）时链接保持原样，不影响离线预览。
+  (function () {
+    var q = window.location.search;
+    if (!q) return;
+    Array.prototype.forEach.call(document.querySelectorAll('a[href]'), function (a) {
+      var href = a.getAttribute('href');
+      if (/^(index|support)\.html$/.test(href)) a.setAttribute('href', href + q);
+    });
+  })();
+</script>
+</body>
+</html>
